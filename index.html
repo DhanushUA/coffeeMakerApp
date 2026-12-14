@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coffee Maker</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ Coffee Maker</h1>
+        <p>Craft your perfect cup</p>
+    </header>
+
+    <main>
+
+        <div class="app">
+
+            <!-- CUSTOMIZATION PANEL -->
+            <section class="panel">
+
+                <!-- Drinks -->
+                <div class="option-group">
+
+                    <h2>Drinks</h2>
+
+                    <div class="radio-group">
+
+                        <label>
+                            <input type="radio" name="drink" value="espresso" checked>
+                            Espresso
+                        </label>
+
+                        <label>
+                            <input type="radio" name="drink" value="latte">
+                            Latte
+                        </label>
+
+                        <label>
+                            <input type="radio" name="drink" value="cappuccino">
+                            Cappuccino
+                        </label>
+
+                        <label>
+                            <input type="radio" name="drink" value="matcha">
+                            Matcha
+                        </label>
+
+                        <label>
+                            <input type="radio" name="drink" value="chai">
+                            Chai
+                        </label>
+
+                        <label>
+                            <input type="radio" name="drink" value="hotchocolate">
+                            Hot Chocolate
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Size -->
+                <div class="option-group">
+
+                    <h2>Size</h2>
+
+                    <div class="radio-group">
+
+                        <label>
+                            <input type="radio" name="size" value="small">
+                            Small
+                        </label>
+
+                        <label>
+                            <input type="radio" name="size" value="medium" checked>
+                            Medium
+                        </label>
+
+                        <label>
+                            <input type="radio" name="size" value="large">
+                            Large
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Milk -->
+                <div class="option-group">
+
+                    <h2>Milk</h2>
+
+                    <div class="radio-group">
+
+                        <label>
+                            <input type="radio" name="milk" value="regular" checked>
+                            Regular
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="oat">
+                            Oat
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="almond">
+                            Almond
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="soy">
+                            Soy
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="none">
+                            No Milk
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Extras -->
+                <div class="option-group">
+
+                    <h2>Extras</h2>
+
+                    <div class="checkbox-group">
+
+                        <label>
+                            <input type="checkbox" name="extras" value="extrashot">
+                            Extra Shot
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="extras" value="vanilla">
+                            Vanilla
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="extras" value="caramel">
+                            Caramel
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="extras" value="whipped">
+                            Whipped Cream
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- COFFEE PREVIEW -->
+            <section class="visual">
+
+                <div class="cup-scene">
+
+                    <div class="cup" id="cup">
+
+                        <div class="cup-fill">
+                            <div class="cup-shine"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="cup-base"></div>
+
+                    <div class="cup-handle"></div>
+
+                    <!-- Extra Badges -->
+                    <div class="badges">
+
+                        <span class="badge" id="badge-extrashot">+</span>
+
+                        <span class="badge" id="badge-vanilla">V</span>
+
+                        <span class="badge" id="badge-caramel">C</span>
+
+                        <span class="badge" id="badge-whipped">W</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ORDER SUMMARY -->
+                <div class="summary" id="summary"></div>
+
+
+                <!-- QUANTITY -->
+                <div class="quantity-control">
+
+                    <h3>Quantity</h3>
+
+                    <div class="quantity-buttons">
+
+                        <button type="button" id="decreaseQty">−</button>
+
+                        <span id="quantityValue">1</span>
+
+                        <button type="button" id="increaseQty">+</button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ACTION BUTTONS -->
+                <div class="action-buttons">
+
+                    <button type="button" id="addToCart">
+                        Add to Cart
+                    </button>
+
+                    <button type="button" id="resetOrder">
+                        Reset Order
+                    </button>
+
+                </div>
+
+                <p id="message" role="status" aria-live="polite"></p>
+
+            </section>
+
+        </div>
+
+
+        <!-- SHOPPING CART -->
+
+<!-- SHOPPING CART -->
+<section class="cart-section">
+
+    <h2>My Cart 🛒</h2>
+
+    <div id="cartItems">
+        <p class="empty-cart">Your cart is empty ☕</p>
+    </div>
+
+    <div class="cart-footer">
+
+        <h3 id="cartTotal">Total: $0.00</h3>
+
+    </div>
+
+    <div class="cart-actions">
+
+        <button id="clearCart" type="button">
+            Clear Cart
+        </button>
+
+        <button id="checkout" type="button">
+            Checkout
+        </button>
+
+    </div>
+
+    <div id="confirmation"></div>
+
+</section>
+
+
+    </main>
+
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
